@@ -1,0 +1,21 @@
+identifier: "urn:uuid:TU-UUID-AQUI"
+
+title: "Título de Tu Libro"
+
+description: >
+  Descripción breve de tu libro.
+  Aquí puedes explicar de qué se trata y a quién va dirigido.
+
+subject:
+  - tema 1
+  - tema 2
+  - tema 3
+
+toc: true
+toc-depth: 3
+
+# Evita la hoja de portada generada por Pandoc (solo usamos tu imagen)
+titlepage: false
+
+cover-image: assets/images/cover.png
+css: styles.css

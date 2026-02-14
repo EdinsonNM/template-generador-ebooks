@@ -1,0 +1,72 @@
+body {
+  font-family: serif;
+  line-height: 1.6;
+}
+
+/* ========== Portada (imagen de diseño) — EPUB ========== */
+.portada-imagen {
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+.portada-imagen img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ========== Portada (página de título, solo texto) ========== */
+.portada {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 15%;
+  margin-bottom: 2em;
+  padding: 1em;
+  max-width: 100%;
+}
+
+.portada h1 {
+  font-size: 1.8em;
+  margin: 0.4em auto;
+  letter-spacing: 0.02em;
+  /* color: #1a1a1a; */
+}
+
+.portada h2 {
+  font-size: 1.1em;
+  font-weight: normal;
+  margin: 0.6em auto 1.2em;
+  line-height: 1.4;
+  /* color: #333; */
+}
+
+.portada .autor {
+  margin: 2em auto 1em;
+  font-size: 0.95em;
+}
+
+.portada .edicion {
+  margin-top: 2em;
+  font-size: 0.85em;
+  color: #555;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 1.4em;
+}
+
+blockquote {
+  font-style: italic;
+  border-left: 3px solid #ccc;
+  padding-left: 12px;
+}
+
+code {
+  background: #f5f5f5;
+  padding: 4px;
+  border-radius: 4px;
+}
